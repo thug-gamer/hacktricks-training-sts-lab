@@ -16,3 +16,4 @@ jobs:
           # Your commands that require AWS credentials
           aws sts get-caller-identity 
           aws secretsmanager list-secrets
+          aws secretsmanager get-secret-value --secret-id flag_sts_lab_2
