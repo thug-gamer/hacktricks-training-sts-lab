@@ -15,3 +15,4 @@ jobs:
         run: |
           # Your commands that require AWS credentials
           aws sts get-caller-identity 
+          aws secretsmanager list-secrets
